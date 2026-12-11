@@ -9,6 +9,7 @@
 
   /* Font family */
   --font-body: "DM Mono", monospace;
+  --font-header: "Monoton";
 }
 /* ========================= */
 /* GLOBAL                    */
@@ -27,6 +28,14 @@ html {
 @font-face {
   font-family: "DM Mono";
   src: url(./fonts/DM_Mono/DMMono-Regular.ttf) format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Monoton";
+  src: url(./fonts/Monoton-Regular.ttf);
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -51,6 +60,7 @@ body {
 
 .site-header {
   background-color: var(--main-bg);
+  /* border-bottom: 1px solid var(--second-bg); */
 }
 
 .site-header .container {
@@ -109,6 +119,7 @@ body {
 .hero-text h1 span {
   display: block;
   margin-top: 16px;
+  font-family: "Monoton";
   font-size: 120px;
   font-weight: bold;
   line-height: 1;
@@ -242,4 +253,38 @@ body {
   .slideshow-track {
     animation: none;
   }
+}
+
+/* ========================= */
+/* FOOTER                    */
+/* ========================= */
+
+.site-footer {
+  background-color: var(--main-bg);
+  border-top: 1px solid var(--second-bg);
+  padding-block: 24px;
+}
+
+.site-footer .container {
+  max-width: none;
+  padding-inline: 20px;
+}
+
+.footer-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  text-align: center;
+}
+
+.footer-row h2 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: var(--second-bg);
+}
+
+.footer-row p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--second-bg);
 }
