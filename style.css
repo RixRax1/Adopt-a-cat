@@ -312,8 +312,10 @@ body {
 }
 
 .cat-card-text {
+  display: block;
   padding: var(--space-medium);
-  min-height: 120px;
+  height: 160px;
+  flex-shrink: 0;
 }
 
 .cat-card-text h2 {
@@ -557,7 +559,7 @@ butten.cat-card {
   margin-top: var(--space-large);
 }
 
-* ========================= */
+/* ========================= */
 /* FAQ                       */
 /* ========================= */
 
