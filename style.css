@@ -415,6 +415,229 @@ butten.cat-card {
 }
 
 /* ========================= */
+/* ADOPTION                  */
+/* ========================= */
+
+.adoption-section {
+  background-color: var(--main-bg);
+  padding-top: var(--page-padding);
+  padding-bottom: var(--section-padding);
+}
+
+.adoption-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: var(--section-gap);
+  min-height: 90vh;
+}
+
+/* Information on the left */
+
+.adoption-info {
+  max-width: 560px;
+  width: 100%;
+  margin-inline: auto;
+}
+
+.adoption-info h2 {
+  margin-bottom: var(--space-medium);
+  font-size: 24px;
+}
+
+.adoption-info p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.adoption-step {
+  margin-top: var(--space-large);
+}
+
+.adoption-step h3 {
+  margin-bottom: var(--space-small);
+  font-size: 18px;
+}
+
+/* Large heading on the right */
+
+.adoption-intro {
+  min-width: 0;
+  text-align: center;
+}
+
+.adoption-intro h1 {
+  font-size: 36px;
+  color: var(--second-bg);
+}
+
+.adoption-intro h1 span {
+  display: block;
+  margin-top: var(--space-medium);
+  font-family: var(--font-header);
+  font-size: 120px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.adoption-intro > p {
+  margin-top: var(--space-large);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ========================= */
+/* ABOUT US                  */
+/* ========================= */
+
+.about-section {
+  background-color: var(--main-bg);
+  padding-top: var(--page-padding);
+  padding-bottom: var(--section-padding);
+}
+
+.about-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: var(--section-gap);
+  min-height: 90vh;
+}
+
+/* Large heading on the left */
+
+.about-intro {
+  min-width: 0;
+  text-align: center;
+}
+
+.about-intro h1 {
+  font-size: 36px;
+  color: var(--second-bg);
+}
+
+.about-intro h1 span {
+  display: block;
+  margin-top: var(--space-medium);
+  font-family: var(--font-header);
+  font-size: 120px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.about-intro p {
+  margin-top: var(--space-large);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Information on the right */
+
+.about-info {
+  width: 100%;
+  max-width: 560px;
+  margin-inline: auto;
+}
+
+.about-info h2 {
+  margin-bottom: var(--space-medium);
+  font-size: 24px;
+}
+
+.about-info p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.about-info p + p {
+  margin-top: var(--space-medium);
+}
+
+.about-block {
+  margin-top: var(--space-large);
+}
+
+* ========================= */
+/* FAQ                       */
+/* ========================= */
+
+.faq-section {
+  background-color: var(--main-bg);
+  padding-top: var(--page-padding);
+  padding-bottom: var(--section-padding);
+}
+
+.faq-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: var(--section-gap);
+  min-height: 90vh;
+}
+
+/* Questions on the left */
+
+.faq-list {
+  width: 100%;
+  max-width: 560px;
+  margin-inline: auto;
+}
+
+.faq-list details {
+  border-bottom: 1px solid var(--second-bg);
+  padding-block: var(--space-large);
+}
+
+.faq-list details:first-child {
+  border-top: 1px solid var(--second-bg);
+}
+
+.faq-list summary {
+  color: var(--second-bg);
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.faq-list summary:focus-visible {
+  outline: 2px solid var(--second-bg);
+  outline-offset: 6px;
+}
+
+.faq-list details p {
+  margin-top: var(--space-medium);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Large heading on the right */
+
+.faq-intro {
+  min-width: 0;
+  text-align: center;
+}
+
+.faq-intro h1 {
+  font-size: 36px;
+  color: var(--second-bg);
+}
+
+.faq-intro h1 span {
+  display: block;
+  margin-top: var(--space-medium);
+  font-family: var(--font-header);
+  font-size: 120px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.faq-intro p {
+  margin-top: var(--space-large);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ========================= */
 /* FOOTER                    */
 /* ========================= */
 
