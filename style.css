@@ -291,6 +291,7 @@ body {
   text-decoration: none;
   transition: transform 0.2s ease;
   font-family: var(--font-body);
+  cursor: pointer;
 }
 
 .cat-card:hover {
