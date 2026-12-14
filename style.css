@@ -236,17 +236,29 @@ body {
 
 .cats-intro h1 {
   margin-bottom: var(--space-medium);
-  font-size: 32px;
+  font-size: 36px;
   line-height: 1.4;
+  color: var(--second-bg);
+}
+
+.cats-intro h1 span {
+  display: block;
+  margin-top: var(--space-medium);
+  font-family: var(--font-header);
+  font-size: 120px;
+  font-weight: bold;
+  line-height: 1;
 }
 
 .cats-intro p {
   font-size: 16px;
   line-height: 1.6;
+  color: var(--second-bg);
 }
 
 .cats-intro p + p {
   margin-top: var(--space-small);
+  color: var(--second-bg);
 }
 
 /* Catcard */
@@ -272,9 +284,10 @@ body {
   overflow: hidden;
   border-radius: var(--radius-card);
   background-color: var(--second-bg);
-  color: var(--card-text);
+  color: var(--main-bg);
   text-decoration: none;
   transition: transform 0.2s ease;
+  font-family: var(--font-body);
 }
 
 .cat-card:hover {
