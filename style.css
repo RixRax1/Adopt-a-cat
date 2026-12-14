@@ -84,6 +84,9 @@ body {
 .site-header {
   background-color: var(--main-bg);
   /* border-bottom: 1px solid var(--second-bg); */
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
 
 .site-header a {
@@ -184,7 +187,7 @@ body {
   padding-bottom: var(--slideshow-gap);
 
   /* Høyere tid gir saktere bevegelse */
-  animation: slide-up 45s linear infinite;
+  animation: slide-up 75s linear infinite;
 }
 
 .slideshow-track img {
